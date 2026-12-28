@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foodhub · Estaciones de snacks corporativas en Bogotá</title>
+<meta name="description" content="Estaciones de snacks corporativas y catering en Bogotá: almuerzos, lanzamientos y coffee breaks con opciones saludables. De 10 a 300 personas.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Fraunces:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#1f5c3d;--hondo:#103524;--lima:#b8dc6a;--hoja:#e8f2dc;--fondo:#fbfcf6;--tinta:#15261c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--fondo);color:var(--tinta);font:400 17px/1.7 "DM Sans",system-ui,sans-serif;overflow-x:hidden}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08}
+h1{font-size:clamp(3rem,11vw,6.6rem);margin:18px 0}
+h2{font-size:clamp(2.1rem,7vw,3.4rem);margin:8px 0 26px}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:center;gap:20px;padding:13px 8px;background:#fbfcf6e6;backdrop-filter:blur(10px)}
+nav a{color:var(--hondo);text-decoration:none;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+section,footer,header{position:relative;padding:92px 22px;text-align:center}
+.caja{max-width:980px;margin:0 auto;position:relative;z-index:1}
+.etiqueta{text-transform:uppercase;letter-spacing:.26em;font-size:.74rem;font-weight:700;color:var(--verde)}
+.oscuro{background:var(--hondo);color:#f4f9ec}
+.oscuro .etiqueta{color:var(--lima)}
+.suave{background:var(--hoja)}
+header{min-height:min(100vh,860px);display:flex;align-items:center;justify-content:center;overflow:hidden;background:var(--hondo);color:#f4f9ec}
+header .etiqueta{color:var(--lima)}
+header em{color:var(--lima)}
+.hoja{position:absolute;border-radius:0 100% 0 100%;background:linear-gradient(135deg,#b8dc6a,#2f7d4f);opacity:.28;will-change:transform}
+.lema{max-width:34rem;margin:0 auto 30px;font-size:1.12rem}
+.boton{display:inline-block;background:var(--lima);color:var(--hondo);text-decoration:none;font:700 .95rem "DM Sans",sans-serif;padding:15px 30px;border-radius:40px;border:2px solid var(--lima);margin:6px;cursor:pointer;transition:transform .25s}
+.boton:hover{transform:translateY(-3px)}
+.boton.borde{background:none;color:var(--lima)}
+.rejilla{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.tarjeta{background:#fff;color:var(--tinta);border-radius:22px;padding:30px 24px;text-align:left;box-shadow:0 8px 30px #10352414;transition:transform .3s}
+.tarjeta:hover{transform:translateY(-6px)}
+.tarjeta h3{font:500 1.4rem Fraunces,Georgia,serif;color:var(--verde);margin-bottom:8px}
+.estrella{border-top:5px solid var(--lima)}
+.cifra{font:500 italic 6rem/1 Fraunces,Georgia,serif;color:var(--verde)}
+.texto{max-width:40rem;margin:0 auto 22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;list-style:none}
+.chips li{border:1.5px solid currentColor;border-radius:40px;padding:8px 18px;font-weight:700;font-size:.9rem}
+form{max-width:560px;margin:0 auto;display:grid;gap:12px;text-align:left}
+label{font-size:.85rem;font-weight:700}
+input,select{width:100%;padding:13px;border-radius:12px;border:1.5px solid #1f5c3d55;font:inherit;background:#fff;color:var(--tinta)}
+footer{background:var(--hondo);color:#cfe0c4;padding:56px 22px}
+footer a{color:var(--lima)}
+.firma{margin-top:28px;font-size:.78rem;opacity:.75}
+.js .ver{opacity:0;transform:translateY(36px);transition:.8s}
+.js .ver.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .ver{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<script>document.body.classList.add('js')</script>
+<nav><a href="#estaciones">Snacks</a><a href="#servicios">Servicios</a><a href="#diana">Diana</a><a href="#cotiza">Cotiza</a></nav>
+<header><i class="hoja" data-v="0.25" style="width:260px;height:260px;left:-8%;top:8%;rotate:10deg"></i><i class="hoja" data-v="-0.18" style="width:150px;height:150px;left:78%;top:12%;rotate:80deg"></i><i class="hoja" data-v="0.35" style="width:320px;height:320px;left:72%;top:62%;rotate:-20deg"></i><i class="hoja" data-v="-0.3" style="width:110px;height:110px;left:12%;top:72%;rotate:140deg"></i><i class="hoja" data-v="0.5" style="width:60px;height:60px;left:62%;top:20%;rotate:30deg"></i><div class="caja"><p class="etiqueta">Catering corporativo · Bogotá</p>
+<h1>Food<em>hub</em></h1>
+<p class="lema"><strong style="display:block;font:italic 500 1.7rem/1.3 Fraunces,Georgia,serif;margin-bottom:8px">Estaciones de snacks corporativas</strong>Opciones frescas y saludables para que tu equipo y tus invitados disfruten en cada evento.</p>
+<a class="boton" href="#cotiza">Cotiza con nosotros</a><a class="boton borde" href="#estaciones">Ver estaciones</a></div></header>
+<section id="estaciones" class="suave"><div class="caja ver"><p class="etiqueta">Nuestra especialidad</p><h2>Estaciones de snacks para empresas</h2><p class="texto">Montamos la estación en tu oficina o evento, con decoración y meseros si los necesitas. La armamos según tu solicitud, de 10 a 300 personas.</p><div class="rejilla"><div class="tarjeta estrella"><h3>Saludable</h3><p>Frutas, frutos secos y bocados equilibrados.</p></div><div class="tarjeta estrella"><h3>Coffee break</h3><p>Café, bebidas y acompañamientos para recargar.</p></div><div class="tarjeta estrella"><h3>Para lanzamientos</h3><p>Una estación vestida con la identidad de tu marca.</p></div></div><p style="margin-top:30px"><a class="boton" style="background:var(--verde);border-color:var(--verde);color:#fff" href="#cotiza">Cotiza tu estación</a></p></div></section>
+<section id="servicios" class=""><div class="caja ver"><p class="etiqueta">Para tu empresa</p><h2>También hacemos</h2><div class="rejilla"><div class="tarjeta estrella"><h3>Almuerzos corporativos</h3><p>Para equipos y reuniones, con menús diseñados según lo que necesitas.</p></div><div class="tarjeta estrella"><h3>Lanzamientos</h3><p>Propuestas que acompañan tu marca y se ven tan bien como saben.</p></div><div class="tarjeta estrella"><h3>Coffee breaks</h3><p>Pausas frescas y equilibradas que recargan al equipo.</p></div><div class="tarjeta "><h3>Desayunos de trabajo</h3><p>Para empezar la jornada con energía.</p></div><div class="tarjeta "><h3>Cócteles y fin de año</h3><p>Celebraciones de empresa cuidadas de principio a fin.</p></div><div class="tarjeta "><h3>Capacitaciones</h3><p>Alimentación puntual y práctica para jornadas largas.</p></div></div><p style="margin:34px 0 14px"><strong>Catering, meseros y decoración</strong> · de 10 a 300 personas</p></div></section>
+<section id="saludable" class="suave"><div class="caja ver"><p class="etiqueta">Gastronomía saludable y actual</p><h2>Comida que evoluciona contigo</h2><p class="texto">Priorizamos propuestas que combinan sabor, frescura y nutrición, con ingredientes de calidad y preparaciones equilibradas. Diseñamos cada menú de acuerdo con tu solicitud.</p><ul class="chips"><li>Vegetarianas</li><li>Veganas</li><li>Sin gluten</li><li>Otras dietas</li></ul></div></section>
+<section id="calidad" class="oscuro"><div class="caja ver"><p class="etiqueta">Respaldo técnico</p><h2>Calidad e inocuidad</h2><p class="texto">Detrás de cada evento hay una Ingeniera de Alimentos. Cuidamos la calidad y la seguridad alimentaria con la misma atención que la experiencia, bajo los lineamientos sanitarios de la normativa colombiana y de la Secretaría Distrital de Salud.</p><ul class="chips"><li>Buenas prácticas de manufactura</li><li>Manipulación de alimentos</li><li>Control de procesos</li><li>Conservación higiénica</li></ul></div></section>
+<section id="diana" class=""><div class="caja ver"><p class="etiqueta">Fundadora</p><h2>Diana Jiménez</h2><p class="cifra">15+</p><p class="etiqueta" style="margin-bottom:26px">años en alimentos y bebidas</p><p class="texto">Ingeniera de Alimentos. He liderado operaciones de alimentación corporativa, servicios gastronómicos y experiencias para empresas, con experiencia en compañías como Google y Netflix.</p><p class="texto">Con Foodhub llevo ese camino a los eventos corporativos y el catering: creatividad, calidad, organización y atención al detalle.</p></div></section>
+<section id="clientes" class="suave"><div class="caja ver"><p class="etiqueta">Han confiado en nosotros</p><h2>Clientes</h2><ul class="chips"><li>Netflix</li><li>Asylum</li><li>El Departamento</li><li>Grupo Dot</li><li>Colliers International</li></ul><p class="texto" style="margin-top:30px">Trabajamos con productoras y plataformas, tecnología y multinacionales, agencias de publicidad, agencias de eventos y empresas que buscan un aliado gastronómico confiable.</p></div></section>
+<section id="cotiza" class=""><div class="caja ver"><p class="etiqueta">Todo Bogotá · Atención de 8 a. m. a 5 p. m.</p><h2>Cotiza tu evento</h2><form id="f"><label>Nombre<input name="Nombre" type="text" required></label><label>Empresa<input name="Empresa" type="text" required></label><label>Teléfono o correo<input name="Contacto" type="text" required></label><label>Fecha<input name="Fecha" type="date" required ></label><label>Horario<input name="Horario" type="time" required ></label><label>Número de personas<input name="Número de personas" type="number" required min="10" max="300"></label><label>Tipo de evento<select name="Tipo de evento"><option>Estación de snacks</option><option>Almuerzo</option><option>Lanzamiento</option><option>Coffee break</option><option>Desayuno de trabajo</option><option>Cóctel</option><option>Fiesta de fin de año</option><option>Capacitación</option></select></label><label>Presupuesto<input name="Presupuesto" type="text" required ></label><button class="boton" style="background:var(--verde);border-color:var(--verde);color:#fff">Enviar solicitud</button><p id="aviso" role="status" style="font-size:.9rem;text-align:center"></p></form><p style="margin-top:18px;font-size:.9rem">Eventos de menos de 30 personas: reserva con mínimo 72 horas.</p></div></section>
+<a class="boton" style="position:fixed;right:16px;bottom:16px;z-index:6;margin:0;background:#25d366;border-color:#25d366;box-shadow:0 6px 20px #0004" href="https://wa.me/573143754585?text=Hola%20Foodhub%2C%20quiero%20cotizar%20un%20evento">WhatsApp</a>
+<footer><p style="font:500 2rem Fraunces,serif;color:#fff">Foodhub</p><p><a href="mailto:Foodhub.cc@gmail.com">Foodhub.cc@gmail.com</a> · Bogotá</p><p><a href="https://wa.me/573143754585">WhatsApp 314 375 4585</a></p><p class="firma">✦ Página creada por Jaime Andrés Castilla</p></footer>
+<script>
+const WHATSAPP='573143754585';
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const d=Object.fromEntries(new FormData(e.target));
+const m='Hola Foodhub, quiero cotizar un evento.\n'+Object.entries(d).map(([k,v])=>k+': '+v).join('\n');
+/* 1. Copia al correo (FormSubmit; se activa una sola vez desde ese buzón) */
+fetch('https://formsubmit.co/ajax/Foodhub.cc@gmail.com',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({...d,_subject:'Nueva cotización desde la página',_template:'table'})}).catch(()=>{});
+/* 2. WhatsApp con el mensaje ya escrito */
+document.getElementById('aviso').textContent='Se abrirá WhatsApp: toca enviar para terminar.';
+location.href='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(m)});
+const o=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visto');o.unobserve(x.target)}}),{threshold:.05});
+document.querySelectorAll('.ver').forEach(e=>o.observe(e));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)addEventListener('scroll',()=>document.querySelectorAll('.hoja').forEach(h=>h.style.transform=`translateY(${scrollY*h.dataset.v}px)`),{passive:true});
+</script>
+</body>
+</html>
