@@ -7,7 +7,7 @@
 <meta name="description" content="Estaciones de snacks, pantry y catering corporativo en Bogotá. Opciones saludables, de 10 a 300 personas.">
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap" rel="stylesheet">
 <style>
-:root{--noche:#07170f;--verde:#12382a;--lima:#c3e27a;--oro:#d8b978;--crema:#f5f0e1;--suave:#a9bcae}
+:root{--noche:#24533c;--verde:#316b4e;--lima:#c3e27a;--oro:#d8b978;--crema:#f5f0e1;--suave:#dbe7da}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--noche);color:var(--crema);font:400 17px/1.7 "DM Sans",system-ui,sans-serif;overflow-x:clip}
@@ -19,7 +19,7 @@ h1 em{color:var(--lima);animation-delay:.18s}
 h2{font-size:clamp(2.3rem,7vw,4.2rem);margin:10px 0 28px}
 h2 em,.paso h3 em{color:var(--oro)}
 .barra{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 0;transform:scaleX(0);background:linear-gradient(90deg,var(--lima),var(--oro));z-index:9}
-nav{position:fixed;top:14px;left:50%;translate:-50% 0;z-index:8;display:flex;gap:18px;padding:10px 20px;border-radius:40px;background:#07170fb3;border:1px solid #d8b97844;backdrop-filter:blur(12px);white-space:nowrap}
+nav{position:fixed;top:14px;left:50%;translate:-50% 0;z-index:8;display:flex;gap:18px;padding:10px 20px;border-radius:40px;background:#24533cb3;border:1px solid #d8b97844;backdrop-filter:blur(12px);white-space:nowrap}
 nav a{color:var(--crema);text-decoration:none;font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
 section{position:relative;padding:110px 22px;text-align:center}
 .caja{max-width:1040px;margin:0 auto}
@@ -27,7 +27,7 @@ section{position:relative;padding:110px 22px;text-align:center}
 .texto{max-width:40rem;margin:0 auto 26px;color:var(--suave)}
 header{position:relative;min-height:min(100vh,900px);display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:100px 22px}
 header .fondo{position:absolute;inset:-15% 0;background:url(snacks.jpg) center/cover;will-change:transform}
-header::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#07170fd9 0,#07170f8c 60%,#07170fcc),linear-gradient(transparent 60%,var(--noche))}
+header::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,#24533cd9 0,#24533c8c 60%,#24533ccc),linear-gradient(transparent 60%,var(--noche))}
 header>.caja{position:relative;z-index:2}
 header .lema{font:italic 400 clamp(1.5rem,5vw,2.3rem)/1.35 Fraunces,Georgia,serif;margin:18px auto 34px;max-width:36rem}
 .hoja{position:absolute;z-index:1;border-radius:0 100% 0 100%;background:linear-gradient(135deg,#c3e27a,#1d6b45);opacity:.3;filter:blur(3px)}
@@ -49,20 +49,20 @@ header .lema{font:italic 400 clamp(1.5rem,5vw,2.3rem)/1.35 Fraunces,Georgia,seri
 .paso li{padding:11px 0;border-bottom:1px solid #d8b9782e;color:var(--suave)}
 .paso li b{color:var(--crema)}
 .rejilla{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.tarjeta{background:linear-gradient(160deg,#17402f,#0c2419);border:1px solid #d8b97833;border-radius:24px;padding:36px 26px;text-align:left;transition:transform .2s;color:var(--suave)}
+.tarjeta{background:linear-gradient(160deg,#3d7a5b,#2e6248);border:1px solid #d8b97833;border-radius:24px;padding:36px 26px;text-align:left;transition:transform .2s;color:var(--suave)}
 .tarjeta h3{font-size:1.6rem;color:var(--crema);margin-bottom:10px}
 .claro{background:var(--crema);color:var(--noche)}
 .claro .etiqueta,.claro .texto{color:#3c5a49}
 .claro h2 em{color:#2f7d4f}
 .opciones{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px}
-.opciones button{font:700 .92rem "DM Sans",sans-serif;padding:13px 22px;border-radius:40px;border:1.5px solid #12382a55;background:transparent;color:var(--noche);cursor:pointer;transition:.25s}
+.opciones button{font:700 .92rem "DM Sans",sans-serif;padding:13px 22px;border-radius:40px;border:1.5px solid #316b4e55;background:transparent;color:var(--noche);cursor:pointer;transition:.25s}
 .opciones button[aria-pressed=true]{background:var(--verde);color:var(--lima);border-color:var(--verde);transform:scale(1.05)}
 .cifra{font:italic 8rem/1 Fraunces,Georgia,serif;color:var(--oro)}
 .chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;list-style:none}
 .chips li{font:400 1.35rem Fraunces,Georgia,serif;border:1px solid #d8b97855;border-radius:40px;padding:10px 24px}
 form{max-width:580px;margin:0 auto;display:grid;gap:12px;text-align:left}
 label{font-size:.78rem;font-weight:700;letter-spacing:.08em;color:var(--suave)}
-input,select,textarea{width:100%;margin-top:4px;padding:14px;border-radius:14px;border:1px solid #d8b97855;background:#0e2a1e;color:var(--crema);font:inherit;color-scheme:dark}
+input,select,textarea{width:100%;margin-top:4px;padding:14px;border-radius:14px;border:1px solid #d8b97855;background:#2d6047;color:var(--crema);font:inherit;color-scheme:dark}
 footer{text-align:center;padding:70px 22px 110px;border-top:1px solid #d8b97833;color:var(--suave)}
 footer a{color:var(--lima)}
 .flota{position:fixed;right:16px;bottom:16px;z-index:8;margin:0;background:#25d366;border-color:#25d366}
@@ -76,7 +76,7 @@ footer a{color:var(--lima)}
 .galeria figure{position:relative;overflow:hidden;border-radius:22px;border:1px solid #d8b97855;aspect-ratio:4/3}
 .galeria img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
 .galeria figure:hover img{transform:scale(1.08)}
-.galeria figcaption{position:absolute;inset:auto 0 0;padding:34px 14px 12px;text-align:left;font:italic 1.15rem Fraunces,Georgia,serif;background:linear-gradient(transparent,#07170fe6)}
+.galeria figcaption{position:absolute;inset:auto 0 0;padding:34px 14px 12px;text-align:left;font:italic 1.15rem Fraunces,Georgia,serif;background:linear-gradient(transparent,#24533ce6)}
 @media (max-width:620px){.galeria{grid-template-columns:1fr}}
 </style>
 </head>
